@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Evaluation set for agent-skills-mcp-server.
+
+  Every question is read-only, independent of the others, and answerable only
+  by combining several tool calls against the library (list -> filter -> get,
+  or search -> rank -> get). Each answer below was verified by solving the
+  question through the running server.
+
+  Answers are single strings suitable for exact comparison, lowercased slugs
+  or bare integers.
+-->
+<evaluation>
+
+  <qa_pair>
+    <question>The agent-skills library groups its skills into software lifecycle phases. Counting the skills in each phase, which single phase contains more skills than any other? Answer with the phase name in lowercase.</question>
+    <answer>build</answer>
+  </qa_pair>
+
+  <qa_pair>
+    <question>Every skill in the agent-skills library is assigned a lifecycle phase except one, which is the meta-skill governing how the other skills are discovered and invoked, and so is deliberately left out of the phase table. What is the slug of that skill?</question>
+    <answer>using-agent-skills</answer>
+  </qa_pair>
+
+  <qa_pair>
+    <question>The agent-skills library publishes four kinds of document: skills, agent personas, reference checklists, and slash commands. Add up the number of documents across all four kinds. What is the total?</question>
+    <answer>41</answer>
+  </qa_pair>
+
+  <qa_pair>
+    <question>Among the specialist agent personas in the agent-skills library, exactly one describes itself as evaluating changes across five named dimensions: correctness, readability, architecture, security, and performance. What is the slug of that persona?</question>
+    <answer>code-reviewer</answer>
+  </qa_pair>
+
+  <qa_pair>
+    <question>I am replacing a legacy system incrementally rather than rewriting it in one go, and I want the library's guidance on the "strangler" pattern. Exactly one document in the entire agent-skills library mentions "strangler". What is its slug?</question>
+    <answer>deprecation-and-migration</answer>
+  </qa_pair>
+
+  <qa_pair>
+    <question>Several skills in the agent-skills library discuss feature flags. Searching the full text of every document, which single skill mentions "feature flag" the most times?</question>
+    <answer>shipping-and-launch</answer>
+  </qa_pair>
+
+  <qa_pair>
+    <question>The test-driven-development skill links out to exactly one supplementary reference checklist rather than inlining its content. What is the slug of that reference?</question>
+    <answer>testing-patterns</answer>
+  </qa_pair>
+
+  <qa_pair>
+    <question>Comparing the full markdown body length of every skill in the agent-skills library, which skill has the longest body?</question>
+    <answer>security-and-hardening</answer>
+  </qa_pair>
+
+  <qa_pair>
+    <question>How many skills does the agent-skills library place in the "review" lifecycle phase? Answer with a number.</question>
+    <answer>4</answer>
+  </qa_pair>
+
+  <qa_pair>
+    <question>One of the slash commands published by the agent-skills library runs a web performance audit by delegating to a specialist persona rather than to a skill. What is the slug of that command?</question>
+    <answer>webperf</answer>
+  </qa_pair>
+
+</evaluation>
